@@ -2,7 +2,7 @@
 
 Welcome to the Student-Fees-Management-System wiki!
 
-Here are some guides that I followed while making this [project](:
+Here are some guides that I followed while making this [project](https://github.com/SDey08/Student-Fees-Management-System):
 
 ### Reference to tutorials
 
